@@ -1,0 +1,1 @@
+This is my working knowledge of Mathematica - with mathematical operations that have the potential to contribute to various mechanical-engineering ventures.
